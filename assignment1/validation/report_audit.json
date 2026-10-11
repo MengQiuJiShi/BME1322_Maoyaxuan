@@ -1,0 +1,39 @@
+{
+  "report": "assignment1/report.md",
+  "sha256": "f60eff3278c908a82ae70791b103e5747dde094e9be93682428c1f0cdf7728a5",
+  "frozen_sources": "all matched",
+  "report_markers": "none",
+  "local_report_links": 7,
+  "independent_replayed_games": 200,
+  "coverage": [
+    "overall design and three modes",
+    "configurable N/K",
+    "algorithm rationale and pseudocode",
+    "evaluation formulas and boundaries",
+    "pruning, candidates and timing",
+    "two configurations; 20 random games per color each",
+    "self-play results and mean length",
+    "depth 3 versus depth 1",
+    "limitations and future work",
+    "course materials and assistance attribution"
+  ],
+  "style_revision": {
+    "skill": "humanizer-zh",
+    "previous_characters": 17325,
+    "current_characters": 11985,
+    "algorithm_equations": "unchanged",
+    "experiment_table_rows": "unchanged"
+  },
+  "part2_examples": {
+    "scope": "Part 2 only",
+    "original_equations": "preserved",
+    "other_sections": "unchanged",
+    "checked_examples": [
+      "L2 coordinates and surviving winning points",
+      "line and window counts",
+      "Lm numerical weight",
+      "normalized evaluation"
+    ]
+  },
+  "user_appendix": "included; technical consistency and repository links checked"
+}

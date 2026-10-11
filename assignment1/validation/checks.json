@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "unit_tests": 72,
+  "unit_failures": 0,
+  "unit_errors": 0,
+  "ruff": "passed",
+  "compileall": "passed",
+  "requirements_install": "passed",
+  "gui_three_modes": "passed",
+  "cli_hvh_invalid_input_and_win": "passed",
+  "standalone_file_load": "passed",
+  "parameter_pairs": 88,
+  "parameter_color_checks": 176,
+  "parameter_budget_seconds": 0.1,
+  "stress_positions_at_5_seconds": 5,
+  "full_teacher_referee_games_at_5_seconds": 6,
+  "max_observed_5s_move_seconds": 4.40015480000875,
+  "additional_experiment_games": 100,
+  "additional_experiment_budget_seconds": 0.1,
+  "experiment_protocol_faults": 0,
+  "ai_sha256": "f69ce70d87840f2625665a283b6650606610b006f738921ca15f37006a935756",
+  "report_status": "completed; see assignment1/report.md",
+  "experiment_summary": [
+    {
+      "n": 9,
+      "k": 4,
+      "group": "random",
+      "games": 40,
+      "reference_side_wins": 40,
+      "draws": 0,
+      "reference_side_losses": 0,
+      "mean_game_length": 8,
+      "mean_ai_move_seconds": 0.03318338294047862
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "group": "self",
+      "games": 4,
+      "reference_side_wins": 2,
+      "draws": 0,
+      "reference_side_losses": 2,
+      "mean_game_length": 17,
+      "mean_ai_move_seconds": 0.04180610588103745
+    },
+    {
+      "n": 9,
+      "k": 4,
+      "group": "depth",
+      "games": 6,
+      "reference_side_wins": 3,
+      "draws": 0,
+      "reference_side_losses": 3,
+      "mean_game_length": 17,
+      "mean_ai_move_seconds": 0.0286562823526123
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "group": "random",
+      "games": 40,
+      "reference_side_wins": 40,
+      "draws": 0,
+      "reference_side_losses": 0,
+      "mean_game_length": 14.2,
+      "mean_ai_move_seconds": 0.054487470407892244
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "group": "self",
+      "games": 4,
+      "reference_side_wins": 2,
+      "draws": 0,
+      "reference_side_losses": 2,
+      "mean_game_length": 30.5,
+      "mean_ai_move_seconds": 0.06412235000010935
+    },
+    {
+      "n": 15,
+      "k": 5,
+      "group": "depth",
+      "games": 6,
+      "reference_side_wins": 0,
+      "draws": 2,
+      "reference_side_losses": 4,
+      "mean_game_length": 115.83333333333333,
+      "mean_ai_move_seconds": 0.06271858071942274
+    }
+  ],
+  "isolated_archive_tests": {
+    "command": "python -I -S tests/run_tests.py",
+    "tests": 72,
+    "failures": 0,
+    "errors": 0,
+    "third_party_packages_enabled": false
+  },
+  "archive_source_hashes": "all matched after extraction",
+  "supplemental_5s_experiments": {
+    "games": 100,
+    "status": "completed",
+    "raw_data": "validation/cpu_experiments_5s_100.json",
+    "independent_referee_replay": "passed all 200 games across both budgets",
+    "statistics": "validation/report_statistics.json"
+  }
+}

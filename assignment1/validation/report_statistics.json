@@ -1,0 +1,1015 @@
+{
+  "analysis_python": "3.11.1",
+  "quantile_method": "nearest rank; pooled per-move times",
+  "self_reference": "black (not alternating first_side label)",
+  "datasets": [
+    {
+      "source": "validation/cpu_experiments_100.json",
+      "source_sha256": "2bda8dceeb44cdbaca254e6b41be7567d0c000f439ea03da0c8943dc469a211b",
+      "ai_sha256": "f69ce70d87840f2625665a283b6650606610b006f738921ca15f37006a935756",
+      "time_limit": 0.1,
+      "python": "3.11.1",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "games": 100,
+      "replay_audit": "all plies, outcomes and timing passed",
+      "groups": [
+        {
+          "n": 9,
+          "k": 4,
+          "group": "random",
+          "reference": "first_side",
+          "overall": {
+            "games": 40,
+            "wins": 40,
+            "draws": 0,
+            "losses": 0,
+            "strict_win_rate": 1.0,
+            "score_rate": 1.0,
+            "mean_game_length": 8,
+            "all_turn_times": {
+              "mean": 0.017637639687109186,
+              "median": 0.0003783999927691184,
+              "p95": 0.08510349999414757,
+              "maximum": 0.08517310000024736,
+              "samples": 320
+            },
+            "reference_times": {
+              "mean": 0.03318338294047862,
+              "median": 0.0004560999950626865,
+              "p95": 0.0851115999976173,
+              "maximum": 0.08517310000024736,
+              "samples": 170
+            },
+            "other_times": {
+              "mean": 1.9130666623823343e-05,
+              "median": 1.8600003386382014e-05,
+              "p95": 2.7400004910305142e-05,
+              "maximum": 7.9699995694682e-05,
+              "samples": 150
+            },
+            "unique_move_traces": 40,
+            "maximum_trace_repetitions": 1
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 7.1,
+              "all_turn_times": {
+                "mean": 0.01277415492899001,
+                "median": 0.0003846000035991892,
+                "p95": 0.08508140000049025,
+                "maximum": 0.08514490000379737,
+                "samples": 142
+              },
+              "reference_times": {
+                "mean": 0.022379070369671905,
+                "median": 0.0004318999999668449,
+                "p95": 0.08510500000556931,
+                "maximum": 0.08514490000379737,
+                "samples": 81
+              },
+              "other_times": {
+                "mean": 2.0086884805856303e-05,
+                "median": 1.9000013708136976e-05,
+                "p95": 2.8299997211433947e-05,
+                "maximum": 7.9699995694682e-05,
+                "samples": 61
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            },
+            "2": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 8.9,
+              "all_turn_times": {
+                "mean": 0.021517498314372798,
+                "median": 0.0002015999998548068,
+                "p95": 0.08510490000480786,
+                "maximum": 0.08517310000024736,
+                "samples": 178
+              },
+              "reference_times": {
+                "mean": 0.043016521347617326,
+                "median": 0.0444193000002997,
+                "p95": 0.08512359998712782,
+                "maximum": 0.08517310000024736,
+                "samples": 89
+              },
+              "other_times": {
+                "mean": 1.8475281128272664e-05,
+                "median": 1.790000533219427e-05,
+                "p95": 2.7300004148855805e-05,
+                "maximum": 3.7300007534213364e-05,
+                "samples": 89
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            }
+          }
+        },
+        {
+          "n": 9,
+          "k": 4,
+          "group": "self",
+          "reference": "black",
+          "overall": {
+            "games": 4,
+            "wins": 4,
+            "draws": 0,
+            "losses": 0,
+            "strict_win_rate": 1.0,
+            "score_rate": 1.0,
+            "mean_game_length": 17,
+            "all_turn_times": {
+              "mean": 0.04180610588103745,
+              "median": 0.018501650003599934,
+              "p95": 0.08511889999499545,
+              "maximum": 0.08526170000550337,
+              "samples": 68
+            },
+            "reference_times": {
+              "mean": 0.030233919443061395,
+              "median": 0.0014276000001700595,
+              "p95": 0.08510379999643192,
+              "maximum": 0.08511889999499545,
+              "samples": 36
+            },
+            "other_times": {
+              "mean": 0.054824815623760514,
+              "median": 0.08505409999634139,
+              "p95": 0.08514280000235885,
+              "maximum": 0.08526170000550337,
+              "samples": 32
+            },
+            "unique_move_traces": 2,
+            "maximum_trace_repetitions": 2
+          }
+        },
+        {
+          "n": 9,
+          "k": 4,
+          "group": "depth",
+          "reference": "first_side",
+          "overall": {
+            "games": 6,
+            "wins": 3,
+            "draws": 0,
+            "losses": 3,
+            "strict_win_rate": 0.5,
+            "score_rate": 0.5,
+            "mean_game_length": 17,
+            "all_turn_times": {
+              "mean": 0.0286562823526123,
+              "median": 0.0050577000074554235,
+              "p95": 0.08509249999769963,
+              "maximum": 0.08516729999973904,
+              "samples": 102
+            },
+            "reference_times": {
+              "mean": 0.036804692157174405,
+              "median": 0.007105500000761822,
+              "p95": 0.08511289999296423,
+              "maximum": 0.08516729999973904,
+              "samples": 51
+            },
+            "other_times": {
+              "mean": 0.020507872548050192,
+              "median": 0.0034684999991441146,
+              "p95": 0.0850639999989653,
+              "maximum": 0.0850944999983767,
+              "samples": 51
+            },
+            "unique_move_traces": 2,
+            "maximum_trace_repetitions": 3
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 3,
+              "wins": 3,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 19,
+              "all_turn_times": {
+                "mean": 0.02808312280614158,
+                "median": 0.004534000006970018,
+                "p95": 0.08511289999296423,
+                "maximum": 0.08516729999973904,
+                "samples": 57
+              },
+              "reference_times": {
+                "mean": 0.03187083000035879,
+                "median": 0.002335799996217247,
+                "p95": 0.08512789999076631,
+                "maximum": 0.08516729999973904,
+                "samples": 30
+              },
+              "other_times": {
+                "mean": 0.023874559257011343,
+                "median": 0.005373499996494502,
+                "p95": 0.0850639999989653,
+                "maximum": 0.0850944999983767,
+                "samples": 27
+              },
+              "unique_move_traces": 2,
+              "maximum_trace_repetitions": 2
+            },
+            "2": {
+              "games": 3,
+              "wins": 0,
+              "draws": 0,
+              "losses": 3,
+              "strict_win_rate": 0.0,
+              "score_rate": 0.0,
+              "mean_game_length": 15,
+              "all_turn_times": {
+                "mean": 0.029382284444808546,
+                "median": 0.006799399998271838,
+                "p95": 0.0850810999982059,
+                "maximum": 0.08511029998771846,
+                "samples": 45
+              },
+              "reference_times": {
+                "mean": 0.043853066666911,
+                "median": 0.04098090001207311,
+                "p95": 0.08509249999769963,
+                "maximum": 0.08511029998771846,
+                "samples": 21
+              },
+              "other_times": {
+                "mean": 0.016720350000468898,
+                "median": 0.000556049999431707,
+                "p95": 0.0845499999995809,
+                "maximum": 0.08506879999185912,
+                "samples": 24
+              },
+              "unique_move_traces": 2,
+              "maximum_trace_repetitions": 2
+            }
+          }
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "group": "random",
+          "reference": "first_side",
+          "overall": {
+            "games": 40,
+            "wins": 40,
+            "draws": 0,
+            "losses": 0,
+            "strict_win_rate": 1.0,
+            "score_rate": 1.0,
+            "mean_game_length": 14.2,
+            "all_turn_times": {
+              "mean": 0.028227086443736664,
+              "median": 0.0011085000005550683,
+              "p95": 0.08534800000779796,
+              "maximum": 0.0859523000108311,
+              "samples": 568
+            },
+            "reference_times": {
+              "mean": 0.054487470407892244,
+              "median": 0.08508375000383239,
+              "p95": 0.08548039999732282,
+              "maximum": 0.0859523000108311,
+              "samples": 294
+            },
+            "other_times": {
+              "mean": 4.988613183249849e-05,
+              "median": 2.9600007110275328e-05,
+              "p95": 0.00015159999020397663,
+              "maximum": 0.00024920000578276813,
+              "samples": 274
+            },
+            "unique_move_traces": 40,
+            "maximum_trace_repetitions": 1
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 12.6,
+              "all_turn_times": {
+                "mean": 0.025722135714622996,
+                "median": 0.001123999994888436,
+                "p95": 0.08532779999950435,
+                "maximum": 0.0859523000108311,
+                "samples": 252
+              },
+              "reference_times": {
+                "mean": 0.047618201470279876,
+                "median": 0.08506644999579294,
+                "p95": 0.08554569999978412,
+                "maximum": 0.0859523000108311,
+                "samples": 136
+              },
+              "other_times": {
+                "mean": 5.0886207990797945e-05,
+                "median": 2.8950002160854638e-05,
+                "p95": 0.000149500003317371,
+                "maximum": 0.00024920000578276813,
+                "samples": 116
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            },
+            "2": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 15.8,
+              "all_turn_times": {
+                "mean": 0.030224705379612117,
+                "median": 0.00062929999694461,
+                "p95": 0.08536440000170842,
+                "maximum": 0.0858833000093,
+                "samples": 316
+              },
+              "reference_times": {
+                "mean": 0.06040025886052061,
+                "median": 0.0851061000066693,
+                "p95": 0.08546479999495205,
+                "maximum": 0.0858833000093,
+                "samples": 158
+              },
+              "other_times": {
+                "mean": 4.9151898703620404e-05,
+                "median": 3.0099996365606785e-05,
+                "p95": 0.00016500000492669642,
+                "maximum": 0.00022400000307243317,
+                "samples": 158
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            }
+          }
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "group": "self",
+          "reference": "black",
+          "overall": {
+            "games": 4,
+            "wins": 2,
+            "draws": 0,
+            "losses": 2,
+            "strict_win_rate": 0.5,
+            "score_rate": 0.5,
+            "mean_game_length": 30.5,
+            "all_turn_times": {
+              "mean": 0.06412235000010935,
+              "median": 0.08509415000298759,
+              "p95": 0.08572129999811295,
+              "maximum": 0.08598679999704473,
+              "samples": 122
+            },
+            "reference_times": {
+              "mean": 0.06323692741927751,
+              "median": 0.08508989999972982,
+              "p95": 0.08577669999795035,
+              "maximum": 0.08598679999704473,
+              "samples": 62
+            },
+            "other_times": {
+              "mean": 0.06503728666696891,
+              "median": 0.08509720000438392,
+              "p95": 0.08569209999404848,
+              "maximum": 0.08581479999702424,
+              "samples": 60
+            },
+            "unique_move_traces": 4,
+            "maximum_trace_repetitions": 1
+          }
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "group": "depth",
+          "reference": "first_side",
+          "overall": {
+            "games": 6,
+            "wins": 0,
+            "draws": 2,
+            "losses": 4,
+            "strict_win_rate": 0.0,
+            "score_rate": 0.16666666666666666,
+            "mean_game_length": 115.83333333333333,
+            "all_turn_times": {
+              "mean": 0.06271858071942274,
+              "median": 0.08508940000319853,
+              "p95": 0.09503370001039002,
+              "maximum": 0.09537439999985509,
+              "samples": 695
+            },
+            "reference_times": {
+              "mean": 0.07942145953774674,
+              "median": 0.08510804999968968,
+              "p95": 0.08574949999456294,
+              "maximum": 0.08649630000581965,
+              "samples": 346
+            },
+            "other_times": {
+              "mean": 0.04615927965598405,
+              "median": 0.01662120000401046,
+              "p95": 0.09504420000303071,
+              "maximum": 0.09537439999985509,
+              "samples": 349
+            },
+            "unique_move_traces": 6,
+            "maximum_trace_repetitions": 1
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 3,
+              "wins": 0,
+              "draws": 0,
+              "losses": 3,
+              "strict_win_rate": 0.0,
+              "score_rate": 0.0,
+              "mean_game_length": 62,
+              "all_turn_times": {
+                "mean": 0.057653122580211526,
+                "median": 0.08505794999655336,
+                "p95": 0.0950308000028599,
+                "maximum": 0.0950581999932183,
+                "samples": 186
+              },
+              "reference_times": {
+                "mean": 0.0753605462360679,
+                "median": 0.08508309999888297,
+                "p95": 0.08577799999329727,
+                "maximum": 0.08649630000581965,
+                "samples": 93
+              },
+              "other_times": {
+                "mean": 0.03994569892435515,
+                "median": 0.015065400002640672,
+                "p95": 0.09504620000370778,
+                "maximum": 0.0950581999932183,
+                "samples": 93
+              },
+              "unique_move_traces": 3,
+              "maximum_trace_repetitions": 1
+            },
+            "2": {
+              "games": 3,
+              "wins": 0,
+              "draws": 2,
+              "losses": 1,
+              "strict_win_rate": 0.0,
+              "score_rate": 0.3333333333333333,
+              "mean_game_length": 169.66666666666666,
+              "all_turn_times": {
+                "mean": 0.06456961257382998,
+                "median": 0.08510389999719337,
+                "p95": 0.0950351000064984,
+                "maximum": 0.09537439999985509,
+                "samples": 509
+              },
+              "reference_times": {
+                "mean": 0.08091420632452988,
+                "median": 0.08512370000244118,
+                "p95": 0.08574949999456294,
+                "maximum": 0.08612180000636727,
+                "samples": 253
+              },
+              "other_times": {
+                "mean": 0.04841655703114611,
+                "median": 0.017735400004312396,
+                "p95": 0.09504420000303071,
+                "maximum": 0.09537439999985509,
+                "samples": 256
+              },
+              "unique_move_traces": 3,
+              "maximum_trace_repetitions": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "validation/cpu_experiments_5s_100.json",
+      "source_sha256": "8385aab105158a81a5655fa93c117bdeda4ad8e9e0b7c7cd99d1e54f0daf67bf",
+      "ai_sha256": "f69ce70d87840f2625665a283b6650606610b006f738921ca15f37006a935756",
+      "time_limit": 5.0,
+      "python": "3.11.1",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "games": 100,
+      "replay_audit": "all plies, outcomes and timing passed",
+      "groups": [
+        {
+          "n": 9,
+          "k": 4,
+          "group": "random",
+          "reference": "first_side",
+          "overall": {
+            "games": 40,
+            "wins": 40,
+            "draws": 0,
+            "losses": 0,
+            "strict_win_rate": 1.0,
+            "score_rate": 1.0,
+            "mean_game_length": 7.6,
+            "all_turn_times": {
+              "mean": 0.4946271970401971,
+              "median": 0.00037694999628001824,
+              "p95": 4.250099700002465,
+              "maximum": 4.350227400005679,
+              "samples": 304
+            },
+            "reference_times": {
+              "mean": 0.9281729783962177,
+              "median": 0.00044895000610267743,
+              "p95": 4.250153600005433,
+              "maximum": 4.350227400005679,
+              "samples": 162
+            },
+            "other_times": {
+              "mean": 1.8629577694605037e-05,
+              "median": 1.7650003428570926e-05,
+              "p95": 2.989999484270811e-05,
+              "maximum": 3.6900004488416016e-05,
+              "samples": 142
+            },
+            "unique_move_traces": 40,
+            "maximum_trace_repetitions": 1
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 7.1,
+              "all_turn_times": {
+                "mean": 0.09872692746571822,
+                "median": 0.00038394999864976853,
+                "p95": 0.31958800001302734,
+                "maximum": 4.350147099990863,
+                "samples": 142
+              },
+              "reference_times": {
+                "mean": 0.17306304074224532,
+                "median": 0.0004256000102031976,
+                "p95": 0.35579990000405814,
+                "maximum": 4.350147099990863,
+                "samples": 81
+              },
+              "other_times": {
+                "mean": 1.831803295272784e-05,
+                "median": 1.7700003809295595e-05,
+                "p95": 2.7999994927085936e-05,
+                "maximum": 3.6900004488416016e-05,
+                "samples": 61
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            },
+            "2": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 8.1,
+              "all_turn_times": {
+                "mean": 0.8416508901239995,
+                "median": 0.00019250000332249328,
+                "p95": 4.250147600003402,
+                "maximum": 4.350227400005679,
+                "samples": 162
+              },
+              "reference_times": {
+                "mean": 1.68328291605019,
+                "median": 0.26704390000668354,
+                "p95": 4.250168200000189,
+                "maximum": 4.350227400005679,
+                "samples": 81
+              },
+              "other_times": {
+                "mean": 1.8864197808858236e-05,
+                "median": 1.750000228639692e-05,
+                "p95": 3.159999323543161e-05,
+                "maximum": 3.640000068116933e-05,
+                "samples": 81
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            }
+          }
+        },
+        {
+          "n": 9,
+          "k": 4,
+          "group": "self",
+          "reference": "black",
+          "overall": {
+            "games": 4,
+            "wins": 4,
+            "draws": 0,
+            "losses": 0,
+            "strict_win_rate": 1.0,
+            "score_rate": 1.0,
+            "mean_game_length": 11,
+            "all_turn_times": {
+              "mean": 1.5532841249994156,
+              "median": 0.011242000000493135,
+              "p95": 4.250154299996211,
+              "maximum": 4.2501969000004465,
+              "samples": 44
+            },
+            "reference_times": {
+              "mean": 0.720597033332524,
+              "median": 0.0013016500015510246,
+              "p95": 4.250154299996211,
+              "maximum": 4.250169899998582,
+              "samples": 24
+            },
+            "other_times": {
+              "mean": 2.5525086349996853,
+              "median": 4.250072149996413,
+              "p95": 4.250154000008479,
+              "maximum": 4.2501969000004465,
+              "samples": 20
+            },
+            "unique_move_traces": 1,
+            "maximum_trace_repetitions": 4
+          }
+        },
+        {
+          "n": 9,
+          "k": 4,
+          "group": "depth",
+          "reference": "first_side",
+          "overall": {
+            "games": 6,
+            "wins": 3,
+            "draws": 0,
+            "losses": 3,
+            "strict_win_rate": 0.5,
+            "score_rate": 0.5,
+            "mean_game_length": 13,
+            "all_turn_times": {
+              "mean": 0.4902816961539196,
+              "median": 0.00467374999425374,
+              "p95": 4.250098300006357,
+              "maximum": 4.250122499986901,
+              "samples": 78
+            },
+            "reference_times": {
+              "mean": 0.9693119487182673,
+              "median": 0.00843479999457486,
+              "p95": 4.25011199999426,
+              "maximum": 4.250122499986901,
+              "samples": 39
+            },
+            "other_times": {
+              "mean": 0.011251443589571863,
+              "median": 0.0038536000065505505,
+              "p95": 0.08196440000028815,
+              "maximum": 0.08266459999140352,
+              "samples": 39
+            },
+            "unique_move_traces": 2,
+            "maximum_trace_repetitions": 3
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 3,
+              "wins": 3,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 11,
+              "all_turn_times": {
+                "mean": 0.39431872727282374,
+                "median": 0.0033414999925298616,
+                "p95": 4.250098600008641,
+                "maximum": 4.25011199999426,
+                "samples": 33
+              },
+              "reference_times": {
+                "mean": 0.7198044833332662,
+                "median": 0.0010857499946723692,
+                "p95": 4.25011199999426,
+                "maximum": 4.25011199999426,
+                "samples": 18
+              },
+              "other_times": {
+                "mean": 0.0037358200002927332,
+                "median": 0.0038536000065505505,
+                "p95": 0.007172199999331497,
+                "maximum": 0.007172199999331497,
+                "samples": 15
+              },
+              "unique_move_traces": 1,
+              "maximum_trace_repetitions": 3
+            },
+            "2": {
+              "games": 3,
+              "wins": 0,
+              "draws": 0,
+              "losses": 3,
+              "strict_win_rate": 0.0,
+              "score_rate": 0.0,
+              "mean_game_length": 15,
+              "all_turn_times": {
+                "mean": 0.5606545400000565,
+                "median": 0.00804950000019744,
+                "p95": 4.2500823000009404,
+                "maximum": 4.250122499986901,
+                "samples": 45
+              },
+              "reference_times": {
+                "mean": 1.1831754904768397,
+                "median": 0.3899315000016941,
+                "p95": 4.250098300006357,
+                "maximum": 4.250122499986901,
+                "samples": 21
+              },
+              "other_times": {
+                "mean": 0.01594870833287132,
+                "median": 0.002835100000083912,
+                "p95": 0.08196440000028815,
+                "maximum": 0.08266459999140352,
+                "samples": 24
+              },
+              "unique_move_traces": 1,
+              "maximum_trace_repetitions": 3
+            }
+          }
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "group": "random",
+          "reference": "first_side",
+          "overall": {
+            "games": 40,
+            "wins": 40,
+            "draws": 0,
+            "losses": 0,
+            "strict_win_rate": 1.0,
+            "score_rate": 1.0,
+            "mean_game_length": 13.85,
+            "all_turn_times": {
+              "mean": 1.2775942945848884,
+              "median": 0.0011118500042357482,
+              "p95": 4.400348299997859,
+              "maximum": 4.450573199996143,
+              "samples": 554
+            },
+            "reference_times": {
+              "mean": 2.466114320557602,
+              "median": 4.2500788000033936,
+              "p95": 4.450163400004385,
+              "maximum": 4.450573199996143,
+              "samples": 287
+            },
+            "other_times": {
+              "mean": 4.6551310847956366e-05,
+              "median": 2.7600006433203816e-05,
+              "p95": 0.00015110000094864517,
+              "maximum": 0.0002153999957954511,
+              "samples": 267
+            },
+            "unique_move_traces": 40,
+            "maximum_trace_repetitions": 1
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 12.8,
+              "all_turn_times": {
+                "mean": 1.14820644335947,
+                "median": 0.0011118500042357482,
+                "p95": 4.450124799986952,
+                "maximum": 4.450573199996143,
+                "samples": 256
+              },
+              "reference_times": {
+                "mean": 2.129965227536572,
+                "median": 0.44061464999685995,
+                "p95": 4.4501808999921195,
+                "maximum": 4.450573199996143,
+                "samples": 138
+              },
+              "other_times": {
+                "mean": 4.786525404581926e-05,
+                "median": 2.7550006052479148e-05,
+                "p95": 0.000145500001963228,
+                "maximum": 0.00018010000349022448,
+                "samples": 118
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            },
+            "2": {
+              "games": 20,
+              "wins": 20,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 14.9,
+              "all_turn_times": {
+                "mean": 1.3887462741610865,
+                "median": 0.0006661499937763438,
+                "p95": 4.40024839999387,
+                "maximum": 4.450414999999339,
+                "samples": 298
+              },
+              "reference_times": {
+                "mean": 2.7774470375837903,
+                "median": 4.250146999998833,
+                "p95": 4.450116699998034,
+                "maximum": 4.450414999999339,
+                "samples": 149
+              },
+              "other_times": {
+                "mean": 4.5510738382534745e-05,
+                "median": 2.7600006433203816e-05,
+                "p95": 0.0001512000017100945,
+                "maximum": 0.0002153999957954511,
+                "samples": 149
+              },
+              "unique_move_traces": 20,
+              "maximum_trace_repetitions": 1
+            }
+          }
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "group": "self",
+          "reference": "black",
+          "overall": {
+            "games": 4,
+            "wins": 2,
+            "draws": 0,
+            "losses": 2,
+            "strict_win_rate": 0.5,
+            "score_rate": 0.5,
+            "mean_game_length": 28,
+            "all_turn_times": {
+              "mean": 2.9253310312503475,
+              "median": 4.250068350003858,
+              "p95": 4.350585100008175,
+              "maximum": 4.420253700009198,
+              "samples": 112
+            },
+            "reference_times": {
+              "mean": 2.720004742105263,
+              "median": 4.250056000004406,
+              "p95": 4.400206399994204,
+              "maximum": 4.420253700009198,
+              "samples": 57
+            },
+            "other_times": {
+              "mean": 3.138123730909799,
+              "median": 4.25015120000171,
+              "p95": 4.3504949000052875,
+              "maximum": 4.3509426999953575,
+              "samples": 55
+            },
+            "unique_move_traces": 3,
+            "maximum_trace_repetitions": 2
+          }
+        },
+        {
+          "n": 15,
+          "k": 5,
+          "group": "depth",
+          "reference": "first_side",
+          "overall": {
+            "games": 6,
+            "wins": 4,
+            "draws": 2,
+            "losses": 0,
+            "strict_win_rate": 0.6666666666666666,
+            "score_rate": 0.8333333333333334,
+            "mean_game_length": 96.16666666666667,
+            "all_turn_times": {
+              "mean": 0.2041864733101132,
+              "median": 0.10904710000613704,
+              "p95": 0.6524917999922764,
+              "maximum": 4.250095900002634,
+              "samples": 577
+            },
+            "reference_times": {
+              "mean": 0.34958863114171973,
+              "median": 0.26090860000113025,
+              "p95": 0.8047261000028811,
+              "maximum": 4.250095900002634,
+              "samples": 289
+            },
+            "other_times": {
+              "mean": 0.058279446874924666,
+              "median": 0.01149549999536248,
+              "p95": 0.16720909999276046,
+              "maximum": 0.2136538000049768,
+              "samples": 288
+            },
+            "unique_move_traces": 5,
+            "maximum_trace_repetitions": 2
+          },
+          "by_reference_color": {
+            "1": {
+              "games": 3,
+              "wins": 3,
+              "draws": 0,
+              "losses": 0,
+              "strict_win_rate": 1.0,
+              "score_rate": 1.0,
+              "mean_game_length": 30.333333333333332,
+              "all_turn_times": {
+                "mean": 0.2516436527465895,
+                "median": 0.022911499996553175,
+                "p95": 0.9209593999985373,
+                "maximum": 1.5346645999961765,
+                "samples": 91
+              },
+              "reference_times": {
+                "mean": 0.4464457680838445,
+                "median": 0.39524480000545736,
+                "p95": 1.3210831999895163,
+                "maximum": 1.5346645999961765,
+                "samples": 47
+              },
+              "other_times": {
+                "mean": 0.04355957499997616,
+                "median": 0.0115401499933796,
+                "p95": 0.1617685000092024,
+                "maximum": 0.16315700000268407,
+                "samples": 44
+              },
+              "unique_move_traces": 2,
+              "maximum_trace_repetitions": 2
+            },
+            "2": {
+              "games": 3,
+              "wins": 1,
+              "draws": 2,
+              "losses": 0,
+              "strict_win_rate": 0.3333333333333333,
+              "score_rate": 0.6666666666666666,
+              "mean_game_length": 162,
+              "all_turn_times": {
+                "mean": 0.19530045823044376,
+                "median": 0.10936294999555685,
+                "p95": 0.5629292999947211,
+                "maximum": 4.250095900002634,
+                "samples": 486
+              },
+              "reference_times": {
+                "mean": 0.33077753429758805,
+                "median": 0.2421092000004137,
+                "p95": 0.6935525000008056,
+                "maximum": 4.250095900002634,
+                "samples": 242
+              },
+              "other_times": {
+                "mean": 0.06093384999991538,
+                "median": 0.01149549999536248,
+                "p95": 0.16772539999510627,
+                "maximum": 0.2136538000049768,
+                "samples": 244
+              },
+              "unique_move_traces": 3,
+              "maximum_trace_repetitions": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

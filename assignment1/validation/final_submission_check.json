@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-10-11T15:51:32.666473+08:00",
+  "unit_tests": {
+    "passed": 72,
+    "failures": 0,
+    "errors": 0,
+    "isolated_python": true
+  },
+  "gui_three_modes": "passed",
+  "ruff": "passed",
+  "compileall": "passed",
+  "requirements_install": "passed; standard library only",
+  "parameter_color_checks": 176,
+  "stress_positions_at_5s": 5,
+  "teacher_games_at_5s": 6,
+  "teacher_game_wins": 6,
+  "maximum_5s_move_seconds": 4.4002114000031725,
+  "source_hashes": "all 34 frozen sources unchanged",
+  "user_report_appendix": "included; technical consistency and relative links checked",
+  "original_experiment_games": 200,
+  "raw_data_hashes": "matched report_statistics.json",
+  "mandatory_paths": "all present",
+  "excluded": "online service, credentials, hash databases, model weights, caches, generated logs"
+}

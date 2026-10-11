@@ -1,0 +1,15 @@
+{
+  "experiment_parallel_games": 1,
+  "decision_backend": "CPU Python standard library",
+  "operating_system": {
+    "Caption": "Microsoft Windows 11 教育版",
+    "Version": "10.0.26300"
+  },
+  "observed_at": "2026-10-11T14:42:57.6329548+08:00",
+  "gpu_used": false,
+  "cpu": {
+    "Name": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "NumberOfCores": 4,
+    "NumberOfLogicalProcessors": 8
+  }
+}
