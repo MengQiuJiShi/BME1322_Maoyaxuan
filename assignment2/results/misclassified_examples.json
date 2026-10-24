@@ -1,0 +1,270 @@
+{
+  "Naive Bayes": [
+    {
+      "index": 8,
+      "true": 5,
+      "predicted": 4,
+      "image": "figures/examples/nb_00008_true5_pred4.png",
+      "raw_aspect": 1.0,
+      "raw_euler": 1,
+      "discrete_features": [
+        4,
+        3,
+        2,
+        2,
+        2,
+        0,
+        3,
+        1,
+        1,
+        1,
+        1,
+        4
+      ]
+    },
+    {
+      "index": 15,
+      "true": 5,
+      "predicted": 3,
+      "image": "figures/examples/nb_00015_true5_pred3.png",
+      "raw_aspect": 0.85,
+      "raw_euler": 1,
+      "discrete_features": [
+        2,
+        3,
+        2,
+        2,
+        2,
+        0,
+        2,
+        0,
+        2,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "index": 33,
+      "true": 4,
+      "predicted": 0,
+      "image": "figures/examples/nb_00033_true4_pred0.png",
+      "raw_aspect": 1.1764705882352942,
+      "raw_euler": 1,
+      "discrete_features": [
+        4,
+        3,
+        4,
+        0,
+        2,
+        4,
+        0,
+        2,
+        2,
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "index": 38,
+      "true": 2,
+      "predicted": 3,
+      "image": "figures/examples/nb_00038_true2_pred3.png",
+      "raw_aspect": 0.9,
+      "raw_euler": 0,
+      "discrete_features": [
+        3,
+        2,
+        2,
+        3,
+        1,
+        3,
+        1,
+        2,
+        4,
+        0,
+        4,
+        2
+      ]
+    },
+    {
+      "index": 46,
+      "true": 1,
+      "predicted": 3,
+      "image": "figures/examples/nb_00046_true1_pred3.png",
+      "raw_aspect": 0.5,
+      "raw_euler": 1,
+      "discrete_features": [
+        1,
+        3,
+        4,
+        1,
+        2,
+        4,
+        0,
+        4,
+        1,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "index": 54,
+      "true": 6,
+      "predicted": 2,
+      "image": "figures/examples/nb_00054_true6_pred2.png",
+      "raw_aspect": 1.0,
+      "raw_euler": 0,
+      "discrete_features": [
+        4,
+        2,
+        3,
+        3,
+        0,
+        1,
+        3,
+        3,
+        1,
+        1,
+        2,
+        2
+      ]
+    }
+  ],
+  "Bayesian Network": [
+    {
+      "index": 18,
+      "true": 3,
+      "predicted": 0,
+      "image": "figures/examples/bn_00018_true3_pred0.png",
+      "raw_aspect": 1.0,
+      "raw_euler": 1,
+      "discrete_features": [
+        4,
+        3,
+        2,
+        3,
+        2,
+        2,
+        0,
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "index": 24,
+      "true": 4,
+      "predicted": 9,
+      "image": "figures/examples/bn_00024_true4_pred9.png",
+      "raw_aspect": 0.7,
+      "raw_euler": 1,
+      "discrete_features": [
+        2,
+        3,
+        2,
+        4,
+        0,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "index": 36,
+      "true": 7,
+      "predicted": 3,
+      "image": "figures/examples/bn_00036_true7_pred3.png",
+      "raw_aspect": 0.9,
+      "raw_euler": 1,
+      "discrete_features": [
+        3,
+        3,
+        1,
+        4,
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "index": 41,
+      "true": 7,
+      "predicted": 2,
+      "image": "figures/examples/bn_00041_true7_pred2.png",
+      "raw_aspect": 0.75,
+      "raw_euler": 1,
+      "discrete_features": [
+        2,
+        3,
+        0,
+        4,
+        2,
+        3,
+        2,
+        3,
+        4,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "index": 62,
+      "true": 9,
+      "predicted": 5,
+      "image": "figures/examples/bn_00062_true9_pred5.png",
+      "raw_aspect": 0.6,
+      "raw_euler": 1,
+      "discrete_features": [
+        1,
+        3,
+        3,
+        2,
+        2,
+        0,
+        3,
+        2,
+        1,
+        4,
+        2,
+        1
+      ]
+    },
+    {
+      "index": 78,
+      "true": 9,
+      "predicted": 8,
+      "image": "figures/examples/bn_00078_true9_pred8.png",
+      "raw_aspect": 0.55,
+      "raw_euler": -1,
+      "discrete_features": [
+        1,
+        1,
+        1,
+        4,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}
