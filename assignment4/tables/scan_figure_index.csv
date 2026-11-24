@@ -1,0 +1,15 @@
+figure,source,configurations,folds,fits
+scan_rbf_course.png,matched_svm.csv,400,5,2000
+scan_linear_course.png,matched_svm.csv,70,5,350
+scan_rbf_raw.png,matched_svm.csv,400,5,2000
+scan_linear_raw.png,matched_svm.csv,70,5,350
+scan_rbf_robust.png,matched_svm.csv,400,5,2000
+scan_linear_robust.png,matched_svm.csv,70,5,350
+scan_lasso.png,imputed_regression.csv,83,5,415
+scan_ridge.png,imputed_regression.csv,80,5,400
+scan_tree_depth.png,tree_joint_folds.csv,70,5,350
+scan_tree_path.png,tree_joint_folds.csv,105,5,525
+scan_capacity.png,capacity_dense.csv,142,5,710
+scan_scaling.png,svm_scaling.csv,66,5,330
+scan_final_weighted_rbf.png,final_rbf_grid.csv,162,5,810
+scan_final_ordinal.png,final_target_grid.csv,134,5,670
