@@ -1,0 +1,112 @@
+{
+  "normalization": "per-image min-max to [0, 1]",
+  "gradcam_self_checks": {
+    "relu_relation_max_abs_diff": 0.0,
+    "raw_cam_positive_fraction": 1.0,
+    "zero_input_cam_std": 0.00370353227481246,
+    "zero_input_cam_range": 0.014861050993204117,
+    "zero_input_cam_max": 0.05249085649847984,
+    "passed": true
+  },
+  "cnn_triplets": [
+    {
+      "file": "figures\\attribution\\cnn_01_correct_high_idx1784.png",
+      "category": "correct_high",
+      "index": 1784,
+      "true": "vasc",
+      "pred": "vasc",
+      "confidence": 0.9997767806053162
+    },
+    {
+      "file": "figures\\attribution\\cnn_02_correct_high_idx449.png",
+      "category": "correct_high",
+      "index": 449,
+      "true": "vasc",
+      "pred": "vasc",
+      "confidence": 0.9993659853935242
+    },
+    {
+      "file": "figures\\attribution\\cnn_03_correct_low_idx684.png",
+      "category": "correct_low",
+      "index": 684,
+      "true": "akiec",
+      "pred": "akiec",
+      "confidence": 0.25979456305503845
+    },
+    {
+      "file": "figures\\attribution\\cnn_04_correct_low_idx1124.png",
+      "category": "correct_low",
+      "index": 1124,
+      "true": "df",
+      "pred": "df",
+      "confidence": 0.26543426513671875
+    },
+    {
+      "file": "figures\\attribution\\cnn_05_incorrect_idx199.png",
+      "category": "incorrect",
+      "index": 199,
+      "true": "akiec",
+      "pred": "bcc",
+      "confidence": 0.9230690598487854
+    },
+    {
+      "file": "figures\\attribution\\cnn_06_incorrect_idx1585.png",
+      "category": "incorrect",
+      "index": 1585,
+      "true": "mel",
+      "pred": "nv",
+      "confidence": 0.8613124489784241
+    }
+  ],
+  "vit_triplets": [
+    {
+      "file": "figures\\attribution\\vit_01_correct_high_idx270.png",
+      "category": "correct_high",
+      "index": 270,
+      "true": "nv",
+      "pred": "nv",
+      "confidence": 0.9195401668548584
+    },
+    {
+      "file": "figures\\attribution\\vit_02_correct_high_idx1062.png",
+      "category": "correct_high",
+      "index": 1062,
+      "true": "nv",
+      "pred": "nv",
+      "confidence": 0.9194349050521851
+    },
+    {
+      "file": "figures\\attribution\\vit_03_correct_low_idx1487.png",
+      "category": "correct_low",
+      "index": 1487,
+      "true": "bcc",
+      "pred": "bcc",
+      "confidence": 0.23541049659252167
+    },
+    {
+      "file": "figures\\attribution\\vit_04_correct_low_idx820.png",
+      "category": "correct_low",
+      "index": 820,
+      "true": "df",
+      "pred": "df",
+      "confidence": 0.263496994972229
+    },
+    {
+      "file": "figures\\attribution\\vit_05_incorrect_idx895.png",
+      "category": "incorrect",
+      "index": 895,
+      "true": "df",
+      "pred": "nv",
+      "confidence": 0.9056310057640076
+    },
+    {
+      "file": "figures\\attribution\\vit_06_incorrect_idx1780.png",
+      "category": "incorrect",
+      "index": 1780,
+      "true": "bkl",
+      "pred": "nv",
+      "confidence": 0.8764914870262146
+    }
+  ],
+  "comparison_figure": "figures\\attribution\\cnn_vs_vit_comparison.png"
+}
